@@ -1,0 +1,11 @@
+# Arquivo de exemplo - COPIE ESTE ARQUIVO PARA .env E PREENCHA COM SEUS DADOS
+
+PORT=3001
+GOOGLE_CALENDAR_ID=seu_email@gmail.com
+GOOGLE_SERVICE_ACCOUNT_KEY=./credentials.json
+
+# INSTRUÇÕES:
+# 1. Copie este arquivo e renomeie para .env (sem o .example)
+# 2. Substitua "seu_email@gmail.com" pelo seu email do Google Calendar
+# 3. Certifique-se de que o arquivo credentials.json está na mesma pasta (server/)
+
